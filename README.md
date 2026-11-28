@@ -1,4 +1,4 @@
-# NOVIRA-26 | Hospital Research Network
+# NOVIRA-26 | Hospital Research Network for students M1 SP
 
 Four fictional hospitals have analyzed **2,400 synthetic patient records**.
 
